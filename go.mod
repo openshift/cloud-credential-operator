@@ -1,6 +1,6 @@
 module github.com/openshift/cloud-credential-operator
 
-go 1.21
+go 1.20
 
 require (
 	cloud.google.com/go v0.115.0 // indirect
