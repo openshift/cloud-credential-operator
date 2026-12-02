@@ -8519,8 +8519,8 @@ go.opentelemetry.io/otel/propagation
 # go.opentelemetry.io/otel/trace v1.10.0
 ## explicit; go 1.17
 go.opentelemetry.io/otel/trace
-# golang.org/x/crypto v0.33.0
-## explicit; go 1.20
+# golang.org/x/crypto v0.33.0 => golang.org/x/crypto v0.23.0
+## explicit; go 1.18
 golang.org/x/crypto/chacha20
 golang.org/x/crypto/chacha20poly1305
 golang.org/x/crypto/cryptobyte
@@ -9345,3 +9345,4 @@ sigs.k8s.io/structured-merge-diff/v4/value
 ## explicit; go 1.12
 sigs.k8s.io/yaml
 # golang.org/x/net => github.com/openshift-sustaining/net v0.35.0-sec.4
+# golang.org/x/crypto => golang.org/x/crypto v0.23.0
