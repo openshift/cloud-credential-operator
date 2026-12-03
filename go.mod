@@ -147,3 +147,7 @@ require (
 
 // CVE-2026-33814: fix HTTP/2 DoS via malformed SETTINGS_MAX_FRAME_SIZE
 replace golang.org/x/net => github.com/openshift-sustaining/net v0.35.0-sec.4
+
+// x/crypto v0.24.0 and later call subtle.XORBytes and bytes.Clone, which
+// are not in Go 1.19. release-4.12 builds with Go 1.19, so stay on v0.23.0.
+replace golang.org/x/crypto => golang.org/x/crypto v0.23.0
